@@ -6,6 +6,8 @@ UGC Ops helps startups plan creator campaigns, write better briefs, manage creat
 
 Stop managing UGC in spreadsheets, DMs, and random Google Drive folders.
 
+![UGC Ops brief linter demo](assets/demo.gif)
+
 ## Quick demo: brief linting
 
 A vague brief:
@@ -33,6 +35,8 @@ $ python3 scripts/brief_lint.py examples/before-after-brief/improved-brief.md
 Brief Score: 100/100
 All rubric criteria satisfied.
 ```
+
+![Brief lint terminal output](assets/demo.png)
 
 Full before/after: [examples/before-after-brief/](examples/before-after-brief/).
 
