@@ -1,0 +1,12 @@
+{
+  "max_score": 100,
+  "criteria": [
+    { "id": "audience_fit", "weight": 20, "description": "Creator's audience matches the campaign's target audience." },
+    { "id": "niche_fit", "weight": 15, "description": "Creator's content niche matches the product category." },
+    { "id": "hook_quality", "weight": 15, "description": "Creator's past content has strong opening hooks (3-second hold)." },
+    { "id": "demo_quality", "weight": 15, "description": "Creator can credibly demo a product on camera." },
+    { "id": "brand_safety", "weight": 15, "description": "Creator's content history has no brand-safety red flags." },
+    { "id": "cost_fit", "weight": 10, "description": "Creator's rate fits the campaign budget per deliverable." },
+    { "id": "availability", "weight": 10, "description": "Creator can meet the campaign deadline." }
+  ]
+}

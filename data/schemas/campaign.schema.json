@@ -1,0 +1,13 @@
+{
+  "campaign_name": "string",
+  "product": "string",
+  "audience": "string",
+  "platforms": ["tiktok", "instagram_reels", "youtube_shorts", "meta_ads", "organic"],
+  "goal": "awareness | conversion | app_install | waitlist | sales | testing",
+  "budget": "number",
+  "creators_target": "number",
+  "deliverables_per_creator": "number",
+  "deadline": "YYYY-MM-DD",
+  "cta": "string",
+  "primary_offer": "string"
+}

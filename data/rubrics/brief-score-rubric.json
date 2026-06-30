@@ -1,0 +1,15 @@
+{
+  "max_score": 100,
+  "criteria": [
+    { "id": "single_customer_pain", "weight": 15, "description": "Brief states one clear customer pain, not a list of features." },
+    { "id": "creator_clarity", "weight": 10, "description": "Creator instructions are unambiguous and actionable." },
+    { "id": "product_proof", "weight": 10, "description": "Brief specifies a concrete product moment to show on camera." },
+    { "id": "hook_quality", "weight": 10, "description": "Brief includes example hooks or hook directions." },
+    { "id": "visual_direction", "weight": 10, "description": "Brief gives filming/visual guidance without over-scripting." },
+    { "id": "creator_freedom", "weight": 10, "description": "Brief leaves room for the creator's own voice and story." },
+    { "id": "cta_clarity", "weight": 10, "description": "Brief states a single, clear call to action." },
+    { "id": "compliance_risks", "weight": 10, "description": "Brief includes a do-not-say / compliance list." },
+    { "id": "deliverables_clarity", "weight": 10, "description": "Brief specifies number, format, and deadline of deliverables." },
+    { "id": "performance_testability", "weight": 5, "description": "Brief is structured so results can be attributed to a hook or angle." }
+  ]
+}

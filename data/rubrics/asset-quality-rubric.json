@@ -1,0 +1,11 @@
+{
+  "max_score": 100,
+  "criteria": [
+    { "id": "hook_present", "weight": 20, "description": "Asset has an identifiable hook in the first 3 seconds." },
+    { "id": "product_moment", "weight": 20, "description": "Asset clearly shows the product being used." },
+    { "id": "audio_quality", "weight": 15, "description": "Audio is clear and free of background noise issues." },
+    { "id": "visual_quality", "weight": 15, "description": "Lighting and framing are usable for paid placement." },
+    { "id": "cta_present", "weight": 15, "description": "Asset includes a clear call to action." },
+    { "id": "brief_adherence", "weight": 15, "description": "Asset follows the brief's required talking points and do-not-say list." }
+  ]
+}

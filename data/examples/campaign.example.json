@@ -1,0 +1,13 @@
+{
+  "campaign_name": "AI Note-Taking App UGC Sprint",
+  "product": "AI note-taking app for college students",
+  "audience": "college students, study creators, productivity TikTokers, nursing/pre-med/CS students",
+  "platforms": ["tiktok", "instagram_reels", "youtube_shorts"],
+  "goal": "app_install",
+  "budget": 5000,
+  "creators_target": 10,
+  "deliverables_per_creator": 3,
+  "deadline": "2026-08-15",
+  "cta": "Try it free before finals",
+  "primary_offer": "Free trial, no credit card"
+}

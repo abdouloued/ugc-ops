@@ -1,0 +1,4 @@
+asset_id,creator_handle,hook,angle,spend,impressions,ctr,cpc,cpa,conversions,notes
+V001,@studycreator,"I stopped rewriting lecture notes",study pain,500,50000,1.8,0.90,18.50,27,strong hook
+V002,@studycreator,"POV: your lecture becomes flashcards",product demo,400,32000,1.1,1.45,42.00,9,weak hold rate
+V003,@momcreator,"What I wish I had before finals week",nostalgia,300,21000,1.4,1.10,30.00,10,middling

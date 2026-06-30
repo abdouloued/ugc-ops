@@ -1,0 +1,10 @@
+{
+  "creator_handle": "string",
+  "deliverable_id": "string",
+  "type": "raw video | edited ad | photo | story | other",
+  "status": "pending | submitted | in_revision | approved | rejected",
+  "due_date": "YYYY-MM-DD",
+  "revision_count": "number",
+  "asset_link": "string",
+  "notes": "string"
+}

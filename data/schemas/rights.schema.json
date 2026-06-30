@@ -1,0 +1,11 @@
+{
+  "creator_handle": "string",
+  "asset_id": "string",
+  "organic_allowed": "yes | no",
+  "paid_allowed": "yes | no",
+  "whitelisting_allowed": "yes | no",
+  "platforms": "string (pipe-separated, e.g. tiktok|instagram)",
+  "term_start": "YYYY-MM-DD",
+  "term_end": "YYYY-MM-DD",
+  "notes": "string"
+}

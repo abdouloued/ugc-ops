@@ -1,0 +1,12 @@
+{
+  "description": "Thresholds used by scripts/generate_campaign_report.py and scripts/generate_next_tests.py to classify performance.csv rows.",
+  "winner_thresholds": {
+    "ctr_min_percent": 1.5,
+    "cpa_max_relative_to_median": 0.85
+  },
+  "loser_thresholds": {
+    "ctr_max_percent": 1.2,
+    "cpa_min_relative_to_median": 1.15
+  },
+  "notes": "A row is a winner if ctr >= ctr_min_percent AND cpa <= median_cpa * cpa_max_relative_to_median. A row is a loser if ctr <= ctr_max_percent OR cpa >= median_cpa * cpa_min_relative_to_median. Everything else is middling."
+}

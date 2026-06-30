@@ -1,0 +1,11 @@
+{
+  "creator_handle": "string",
+  "platform": "tiktok | instagram | youtube | other",
+  "niche": "string",
+  "audience_fit": "low | medium | high",
+  "status": "sourced | contacted | shortlisted | negotiating | confirmed | declined",
+  "rate": "number",
+  "deliverables": "string",
+  "deadline": "YYYY-MM-DD",
+  "notes": "string"
+}

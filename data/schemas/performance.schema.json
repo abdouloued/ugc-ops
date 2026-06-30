@@ -1,0 +1,13 @@
+{
+  "asset_id": "string",
+  "creator_handle": "string",
+  "hook": "string",
+  "angle": "string",
+  "spend": "number",
+  "impressions": "number",
+  "ctr": "number (percent)",
+  "cpc": "number",
+  "cpa": "number",
+  "conversions": "number",
+  "notes": "string"
+}
